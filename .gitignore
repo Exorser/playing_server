@@ -1,0 +1,12 @@
+# Saints PW — в GitHub только документация (docs/)
+# Игнорируем всё в корне репозитория…
+/*
+
+# …кроме папки docs и самого .gitignore
+!.gitignore
+!docs/
+!docs/**
+
+# На всякий случай — типичный мусор (если появится внутри docs)
+docs/**/.DS_Store
+docs/**/Thumbs.db
